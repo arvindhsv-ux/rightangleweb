@@ -5,15 +5,16 @@ import { aboutdata } from '@/app/types/aboutdata'
 import { workdata } from '@/app/types/workdata'
 import { featureddata } from '@/app/types/featureddata'
 import { testimonials } from '@/app/types/testimonials'
-import { articles } from '@/app/types/articles'
+import { journeyMilestone } from '@/app/types/journey'
 import { footerlinks } from '@/app/types/footerlinks'
+import { clientlogo } from '@/app/types/clients'
 
 // header nav-links data
 const headerData: HeaderItem[] = [
   { label: 'Our Story', href: '#About' },
   { label: 'Team', href: '#Team' },
   { label: 'FAQ', href: '#FAQ' },
-  { label: 'Journey', href: '#Blog' },
+  { label: 'Journey', href: '#Journey' },
   { label: 'Docs', href: '/documentation' },
 ]
 
@@ -40,6 +41,28 @@ const Aboutdata: aboutdata[] = [
       'Every engagement starts with understanding your operations, then we design custom, no-code/low-code and cloud solutions - backed by a 24/7 helpdesk and transparent communication.',
     link: 'Learn more',
   },
+]
+
+// client logos
+const ClientsData: clientlogo[] = [
+  { name: 'ComparePower', logo: '/images/clients/image1.png' },
+  { name: 'Gambhirs', logo: '/images/clients/image2.png' },
+  { name: 'Just Casuals', logo: '/images/clients/image214.png' },
+  { name: 'Why Institute', logo: '/images/clients/image3.png' },
+  { name: 'Terre des Hommes', logo: '/images/clients/image354.png' },
+  { name: 'Bull', logo: '/images/clients/image36.png' },
+  { name: '', logo: '/images/clients/image4.png' },
+  { name: 'Dam Easy Flood Barriers', logo: '/images/clients/image5.png' },
+  { name: 'New Incentives', logo: '/images/clients/image54.png' },
+  { name: 'GoGo', logo: '/images/clients/image56.png' },
+  { name: 'Half Machine', logo: '/images/clients/image56321.png' },
+  { name: 'Med Learnity', logo: '/images/clients/image6.png' },
+  { name: 'VersaPile', logo: '/images/clients/image7.png' },
+  { name: 'Business English Academy', logo: '/images/clients/image78.png' },
+  { name: 'CID Super Decor', logo: '/images/clients/image8.png' },
+  { name: '', logo: '/images/clients/image9.png' },
+  { name: '', logo: '/images/clients/image986.png' },
+  { name: 'Lively', logo: '/images/clients/lively.png' },
 ]
 
 // work-data
@@ -150,55 +173,42 @@ const TestimonialsData: testimonials[] = [
   },
 ]
 
-// artical data
-const ArticlesData: articles[] = [
+// journey milestones
+const JourneyData: journeyMilestone[] = [
   {
-    time: '2 min',
-    heading: 'Where it all began:',
-    heading2: 'a 100 sq.ft. space in Koduvai',
-    name: '2019',
-    date: 'Founded by Dhana Siddharth Selvam with 3 graduates',
-    imgSrc: '/images/articles/article.png',
+    year: '2019',
+    description:
+      'Dhana Siddharth Selvam started Right Angle Solutions in a 100 sq.ft. space in the quaint village of Koduvai. With just three fresh graduates on the team, we embarked on a journey with a clear mission: "Innovate to create impactful solutions for businesses and individuals." Our initial focus was on providing macro services, laying a strong foundation for our future endeavors.',
   },
   {
-    time: '2 min',
-    heading: 'Venturing into',
-    heading2: 'Data Management Services',
-    name: '2021',
-    date: 'Team grows to 15 members',
-    imgSrc: '/images/articles/article2.png',
+    year: '2020',
+    description:
+      "Our team grew to four dedicated professionals. We expanded our service offerings to include Web Application Development, embracing the digital landscape and delivering innovative solutions to meet our clients' evolving needs.",
   },
   {
-    time: '2 min',
-    heading: 'Launching App',
-    heading2: 'Development for Android & iOS',
-    name: '2023',
-    date: 'Team grows to 149 employees',
-    imgSrc: '/images/articles/article3.png',
+    year: '2021',
+    description:
+      'By 2021, our team had expanded to 15 talented individuals. This year marked a significant milestone as we ventured into Data Management Services.',
   },
   {
-    time: '3 min',
-    heading: 'Our first office building,',
-    heading2: '250+ clients in 30+ countries',
-    name: '2024',
-    date: 'Team grows to 180+ professionals',
-    imgSrc: '/images/articles/article.png',
+    year: '2022',
+    description:
+      'Our team saw remarkable growth in 2022, reaching 61 members. We broadened our service portfolio to include customer support, ensuring that our clients received top-notch assistance and care.',
   },
   {
-    time: '2 min',
-    heading: 'Now an official',
-    heading2: 'Odoo Ready Partner',
-    name: '2025',
-    date: 'Odoo & Cloud Database certifications',
-    imgSrc: '/images/articles/article2.png',
+    year: '2023',
+    description:
+      'In 2023, our team grew to 149 employees, and we introduced App Development Services for both Android and iOS platforms.',
   },
   {
-    time: '2 min',
-    heading: 'Broadening into',
-    heading2: 'Customer Support Services',
-    name: '2022',
-    date: 'Team grows to 61 members',
-    imgSrc: '/images/articles/article3.png',
+    year: '2024',
+    description:
+      '2024 was a landmark year for us as we celebrated the completion of our very first IT company building. Our team has now grown to over 180 professionals, and we proudly serve more than 250 clients across 30+ countries. This achievement marks our commitment to growth, innovation, and delivering exceptional solutions on a global scale.',
+  },
+  {
+    year: '2025',
+    description:
+      'In 2025, we strengthened our technical expertise with industry-recognized certifications in Odoo and Cloud Database Engineering. Alongside delivering scalable solutions, we invested in talent development through internships and campus hiring, recruiting multiple candidates from three well-reputed colleges. This year marked a significant milestone in strengthening our commitment to quality and future-ready expertise.',
   },
 ]
 
@@ -210,7 +220,7 @@ const FooterLinksData: footerlinks[] = [
       { label: 'Our Story', href: '#About' },
       { label: 'Team', href: '#Team' },
       { label: 'FAQ', href: '#FAQ' },
-      { label: 'Journey', href: '#Blog' },
+      { label: 'Journey', href: '#Journey' },
     ],
   },
   {
@@ -250,10 +260,11 @@ export const GET = () => {
   return NextResponse.json({
     headerData,
     Aboutdata,
+    ClientsData,
     WorkData,
     FeaturedData,
     TestimonialsData,
-    ArticlesData,
+    JourneyData,
     FooterLinksData,
   })
 }
