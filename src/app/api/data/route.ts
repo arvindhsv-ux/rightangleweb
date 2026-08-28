@@ -184,31 +184,37 @@ const JourneyData: journeyMilestone[] = [
     year: '2020',
     description:
       "Our team grew to four dedicated professionals. We expanded our service offerings to include Web Application Development, embracing the digital landscape and delivering innovative solutions to meet our clients' evolving needs.",
+    image: '/images/journey/2020.gif',
   },
   {
     year: '2021',
     description:
       'By 2021, our team had expanded to 15 talented individuals. This year marked a significant milestone as we ventured into Data Management Services.',
+    image: '/images/journey/2021.gif',
   },
   {
     year: '2022',
     description:
       'Our team saw remarkable growth in 2022, reaching 61 members. We broadened our service portfolio to include customer support, ensuring that our clients received top-notch assistance and care.',
+    image: '/images/journey/2022.gif',
   },
   {
     year: '2023',
     description:
       'In 2023, our team grew to 149 employees, and we introduced App Development Services for both Android and iOS platforms.',
+    image: '/images/journey/2023.gif',
   },
   {
     year: '2024',
     description:
       '2024 was a landmark year for us as we celebrated the completion of our very first IT company building. Our team has now grown to over 180 professionals, and we proudly serve more than 250 clients across 30+ countries. This achievement marks our commitment to growth, innovation, and delivering exceptional solutions on a global scale.',
+    image: '/images/journey/2024.png',
   },
   {
     year: '2025',
     description:
       'In 2025, we strengthened our technical expertise with industry-recognized certifications in Odoo and Cloud Database Engineering. Alongside delivering scalable solutions, we invested in talent development through internships and campus hiring, recruiting multiple candidates from three well-reputed colleges. This year marked a significant milestone in strengthening our commitment to quality and future-ready expertise.',
+    image: '/images/journey/2025.png',
   },
 ]
 
