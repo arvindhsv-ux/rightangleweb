@@ -52,8 +52,8 @@ const Aboutus = () => {
               : about.map((item, i) => (
                   <div
                     key={i}
-                    className='hover:bg-darkmode bg-white rounded-3xl p-8 shadow-xl group'>
-                    <h5 className='group-hover:text-white mb-5'>
+                    className='hover:bg-primary/5 bg-white rounded-3xl p-8 shadow-xl transition-colors duration-300 group'>
+                    <h5 className='mb-5'>
                       {item.heading}
                     </h5>
                     <Image
@@ -63,11 +63,11 @@ const Aboutus = () => {
                       height={100}
                       className='mb-5'
                     />
-                    <p className='text-lg font-normal text-black group-hover:text-white mb-5'>
+                    <p className='text-lg font-normal text-black mb-5'>
                       {item.paragraph}
                     </p>
                     <Link
-                      href='#'
+                      href={item.href ?? '#'}
                       className='text-18 font-semibold text-primary hover-underline flex items-center'>
                       {item.link}
                       <Icon

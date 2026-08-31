@@ -103,9 +103,31 @@ html {
   overflow-x: hidden;
 }
 
+body {
+  font-family: 'Satoshi', sans-serif;
+}
+
 .bg-joinus {
   background-image: url('/images/joinus/horn.svg'),
     url('/images/joinus/paint.svg');
   background-repeat: no-repeat, no-repeat;
   background-position: 90% 100%, 2% 18%;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.clients-marquee-track {
+  animation: marquee 40s linear infinite;
+  will-change: transform;
+}
+
+.clients-marquee:hover .clients-marquee-track {
+  animation-play-state: paused;
 }

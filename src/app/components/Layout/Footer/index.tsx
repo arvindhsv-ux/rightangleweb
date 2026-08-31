@@ -4,11 +4,13 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
 import { footerlinks } from '@/app/types/footerlinks'
+import { useHashNav } from '@/lib/useHashNav'
 
 const footer = () => {
   // fetch data
 
   const [footerlinks, setFooterLinks] = useState<footerlinks[]>([])
+  const handleHashNav = useHashNav()
 
   useEffect(() => {
     const fetchData = async () => {
@@ -77,6 +79,7 @@ const footer = () => {
                   <li key={i} className='mb-5'>
                     <Link
                       href={`${item.href}`}
+                      onClick={(e) => handleHashNav(e, item.href ?? '')}
                       className='text-white text-lg font-normal mb-6 space-links hover:text-white/60 hover:underline'>
                       {item.label}
                     </Link>
@@ -93,7 +96,7 @@ const footer = () => {
           <div className='mt-4 grid grid-cols-1 gap-y-10 gap-x-16 sm:grid-cols-2 xl:gap-x-8'>
             <div>
               <p className='text-center md:text-start text-white text-lg'>
-                © 2025 - All Rights Reserved by Right Angle Solutions
+                © 2026 - All Rights Reserved by Right Angle Solutions
               </p>
             </div>
             <div className='flex justify-center md:justify-end'>

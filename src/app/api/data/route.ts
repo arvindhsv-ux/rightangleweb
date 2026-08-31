@@ -11,11 +11,10 @@ import { clientlogo } from '@/app/types/clients'
 
 // header nav-links data
 const headerData: HeaderItem[] = [
-  { label: 'Our Story', href: '#About' },
-  { label: 'Team', href: '#Team' },
-  { label: 'FAQ', href: '#FAQ' },
-  { label: 'Journey', href: '#Journey' },
-  { label: 'Docs', href: '/documentation' },
+  { label: 'Our Story', href: '/#About' },
+  { label: 'Team', href: '/#Team' },
+  { label: 'FAQ', href: '/#FAQ' },
+  { label: 'Journey', href: '/our-story#Journey' },
 ]
 
 // about data
@@ -26,6 +25,7 @@ const Aboutdata: aboutdata[] = [
     paragraph:
       'Started by Dhana Siddharth Selvam in a 100 sq.ft. space in Koduvai back in 2019, Right Angle Solutions has grown into a team of 180+ professionals serving 250+ clients across 30+ countries.',
     link: 'Learn more',
+    href: '/our-story',
   },
   {
     heading: 'What We Do.',
@@ -33,6 +33,7 @@ const Aboutdata: aboutdata[] = [
     paragraph:
       'We build CRM tools on spreadsheets, ERP systems as an official Odoo Ready partner, data and inventory management apps, Google Workspace solutions, and Android/iOS apps.',
     link: 'Learn more',
+    href: '/what-we-do',
   },
   {
     heading: 'Our Approach.',
@@ -40,6 +41,7 @@ const Aboutdata: aboutdata[] = [
     paragraph:
       'Every engagement starts with understanding your operations, then we design custom, no-code/low-code and cloud solutions - backed by a 24/7 helpdesk and transparent communication.',
     link: 'Learn more',
+    href: '/our-approach',
   },
 ]
 
@@ -223,19 +225,19 @@ const FooterLinksData: footerlinks[] = [
   {
     section: 'Menu',
     links: [
-      { label: 'Our Story', href: '#About' },
-      { label: 'Team', href: '#Team' },
-      { label: 'FAQ', href: '#FAQ' },
-      { label: 'Journey', href: '#Journey' },
+      { label: 'Our Story', href: '/#About' },
+      { label: 'Team', href: '/#Team' },
+      { label: 'FAQ', href: '/#FAQ' },
+      { label: 'Journey', href: '/our-story#Journey' },
     ],
   },
   {
     section: 'Services',
     links: [
-      { label: 'CRM & Spreadsheets', href: '#About' },
-      { label: 'ERP & Odoo Solutions', href: '#About' },
-      { label: 'Data & Inventory', href: '#About' },
-      { label: 'Google Workspace', href: '#About' },
+      { label: 'CRM & Spreadsheets', href: '/#About' },
+      { label: 'ERP & Odoo Solutions', href: '/#About' },
+      { label: 'Data & Inventory', href: '/#About' },
+      { label: 'Google Workspace', href: '/#About' },
     ],
   },
   {

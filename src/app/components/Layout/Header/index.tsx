@@ -87,7 +87,7 @@ const Header: React.FC = () => {
               sticky ? 'py-3' : 'py-7'
             }`}>
             <Link
-              href='#join'
+              href='/#join'
               className='hidden lg:block bg-darkmode text-white hover:bg-transparent hover:text-darkmode border border-darkmode px-4 py-2 rounded-lg hover:cursor-pointer'>
               Talk to Us
             </Link>
@@ -128,7 +128,7 @@ const Header: React.FC = () => {
             )}
             <div className='mt-4 flex flex-col space-y-4 w-full'>
               <Link
-                href='#join'
+                href='/#join'
                 className='bg-primary text-white px-4 py-2 rounded-lg hover:bg-blue-700 text-center'
                 onClick={() => {
                   setNavbarOpen(false)

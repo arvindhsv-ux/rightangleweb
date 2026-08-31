@@ -3,10 +3,12 @@ import { useState } from "react";
 import Link from "next/link";
 import { HeaderItem } from "../../../../types/menu";
 import { usePathname } from "next/navigation";
+import { useHashNav } from "@/lib/useHashNav";
 
 const HeaderLink: React.FC<{ item: HeaderItem }> = ({ item }) => {
   const [submenuOpen, setSubmenuOpen] = useState(false);
   const path = usePathname();
+  const handleHashNav = useHashNav();
   const handleMouseEnter = () => {
     if (item.submenu) {
       setSubmenuOpen(true);
@@ -24,6 +26,7 @@ const HeaderLink: React.FC<{ item: HeaderItem }> = ({ item }) => {
     >
       <Link
         href={item.href}
+        onClick={(e) => handleHashNav(e, item.href)}
         className={`text-lg flex hover:text-black capitalized  ${
           path === item.href ? "text-black/75 " : " text-black/75 "
         }`}
@@ -57,6 +60,7 @@ const HeaderLink: React.FC<{ item: HeaderItem }> = ({ item }) => {
             <Link
               key={index}
               href={subItem.href}
+              onClick={(e) => handleHashNav(e, subItem.href)}
               className={`block px-4 py-2   ${
                 path === subItem.href
                   ? "text-white"

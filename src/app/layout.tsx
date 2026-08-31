@@ -1,10 +1,8 @@
-import { Manrope } from 'next/font/google'
 import './globals.css'
 import Header from '@/app/components/Layout/Header'
 import Footer from '@/app/components/Layout/Footer'
 import ScrollToTop from '@/app/components/ScrollToTop'
 import Aoscompo from '@/utils/aos'
-const font = Manrope({ subsets: ['latin'] })
 
 export default function RootLayout({
   children,
@@ -13,7 +11,14 @@ export default function RootLayout({
 }>) {
   return (
     <html lang='en' suppressHydrationWarning>
-      <body className={`${font.className}`}>
+      <head>
+        <link rel='preconnect' href='https://api.fontshare.com' />
+        <link
+          href='https://api.fontshare.com/v2/css?f[]=satoshi@400,500,600,700,900&display=swap'
+          rel='stylesheet'
+        />
+      </head>
+      <body>
         <Aoscompo>
           <Header />
           {children}

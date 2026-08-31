@@ -43,13 +43,18 @@ const Hero = () => {
             </Link>
           </div>
           <div className='xl:col-span-7 lg:col-span-6 lg:block hidden'>
-            <Image
-              src='/images/hero/banner-image.png'
-              alt='banner image'
-              width={600}
-              height={600}
-              className='w-full'
-            />
+            <motion.div
+              animate={{ y: [0, -18, 0] }}
+              transition={{ duration: 3, repeat: Infinity, ease: 'easeInOut' }}
+            >
+              <Image
+                src='/images/hero/banner-image.png'
+                alt='banner image'
+                width={600}
+                height={600}
+                className='w-full'
+              />
+            </motion.div>
           </div>
         </div>
       </div>

@@ -1,5 +1,5 @@
 {
-  "name": "desgy_project",
+  "name": "ras_project",
   "version": "2.0.0",
   "private": true,
   "scripts": {
@@ -14,10 +14,11 @@
     "@iconify/react": "^5.0.1",
     "aos": "^2.3.4",
     "axios": "^1.7.2",
+    "class-variance-authority": "^0.7.1",
     "date-fns": "^3.4.0",
     "framer-motion": "^11.11.9",
     "gray-matter": "^4.0.3",
-    "next": "^15.2.4",
+    "next": "^15.5.24",
     "next-auth": "^4.24.7",
     "next-themes": "^0.3.0",
     "react": "^19.1.0",
@@ -26,7 +27,8 @@
     "react-slick": "^0.30.2",
     "remark": "^15.0.1",
     "remark-html": "^16.0.1",
-    "slick-carousel": "^1.8.1"
+    "slick-carousel": "^1.8.1",
+    "tailwind-merge": "^3.6.0"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.1.2",
@@ -35,6 +37,7 @@
     "@types/react": "^19.1.0",
     "@types/react-dom": "^19.1.1",
     "@types/react-slick": "^0.23.13",
+    "playwright": "^1.62.1",
     "postcss": "^8",
     "tailwindcss": "^4.1.2",
     "typescript": "^5"

@@ -1,9 +1,11 @@
 import { useState } from "react";
 import Link from "next/link";
 import { HeaderItem } from "../../../../types/menu";
+import { useHashNav } from "@/lib/useHashNav";
 
 const MobileHeaderLink: React.FC<{ item: HeaderItem }> = ({ item }) => {
   const [submenuOpen, setSubmenuOpen] = useState(false);
+  const handleHashNav = useHashNav();
 
   const handleToggle = () => {
     setSubmenuOpen(!submenuOpen);
@@ -13,7 +15,11 @@ const MobileHeaderLink: React.FC<{ item: HeaderItem }> = ({ item }) => {
     <div className="relative w-full">
       <Link
         href={item.href}
-        onClick={item.submenu ? handleToggle : undefined}
+        onClick={
+          item.submenu
+            ? handleToggle
+            : (e) => handleHashNav(e, item.href)
+        }
         className="flex items-center justify-between w-full py-2 text-white text-muted focus:outline-hidden"
       >
         {item.label}
@@ -41,6 +47,7 @@ const MobileHeaderLink: React.FC<{ item: HeaderItem }> = ({ item }) => {
             <Link
               key={index}
               href={subItem.href}
+              onClick={(e) => handleHashNav(e, subItem.href)}
               className="block py-2 text-gray-500 hover:bg-gray-200"
             >
               {subItem.label}
